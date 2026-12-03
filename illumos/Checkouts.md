@@ -341,3 +341,13 @@ libc @ ILLUMOS_0.60
 572fb36b111ea00ebf4bc9ec92af116354d44562
 [manually revert 3cb7d45669f9143c833d58e902f8880804a51791]
 [manually revert 6b8791159f33fb8479bb3c5a19e624dff6ed35bf]
+
+m41.2
+libc @ ILLUMOS_0.61
+4f298dea7d360fec27554132edfa187bf9f93410
+
+m41lx.2
+libc @ ILLUMOS_0.61
+6aa2135936be23be28274b7229b0a76ceb834a04
+[manually revert 3cb7d45669f9143c833d58e902f8880804a51791]
+[manually revert 6b8791159f33fb8479bb3c5a19e624dff6ed35bf]
